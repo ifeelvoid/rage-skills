@@ -1,0 +1,4 @@
+interface:
+  display_name: "XQC — SWARM IT"
+  short_description: "Split a coding task across agents and verify the result"
+  default_prompt: "Use $xqc to swarm the active engineering task, integrate the changes, and verify the user-visible result."

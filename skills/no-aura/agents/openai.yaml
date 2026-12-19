@@ -1,0 +1,4 @@
+interface:
+  display_name: "No Aura"
+  short_description: "Give generic creative work one memorable signature"
+  default_prompt: "Use $no-aura to find what feels generic and give this work a distinctive signature."

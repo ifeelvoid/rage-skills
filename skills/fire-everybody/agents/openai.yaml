@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fire Everybody"
+  short_description: "Break a failed coding loop and test a new explanation"
+  default_prompt: "Use $fire-everybody to revisit the failed approach and prove what actually fixes the issue."

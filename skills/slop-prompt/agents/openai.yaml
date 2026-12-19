@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slop Prompt"
+  short_description: "Turn a messy build request into a tested feature"
+  default_prompt: "Use $slop-prompt to take my rough request through implementation and verification."
