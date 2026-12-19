@@ -44,3 +44,7 @@ Codex can select skills from ordinary language. For more consistent routing, add
 These are instructions. They add no permissions, background processes or API keys. Parallel work depends on your agent settings and can use more tokens. If delegation is unavailable, xqc runs locally and says so.
 
 Inspired by [the clip](https://x.com/Bitflicker64/status/2133185490094563478). Independent fan project by IFEELVOID. No affiliation with xQc or OpenAI.
+
+## License
+
+[MIT](LICENSE) © 2026 IFEELVOID.
